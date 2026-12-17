@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <a href="../index.html" class="logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <button id="sidebarToggle" class="menu-toggle"
+                type="button" aria-label="Toggle sidebar">☰</button>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+            <div class="user-avatar">👨🏻‍💻</div>
+            <div>
+                <h4>Welcome, Samir</h4>
+                <p>Student Developer</p>
+            </div>
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="side-link">
+                <span>◈</span> Dashboard
+            </a>
+
+            <a href="discover.html" class="side-link">
+                <span>🔍</span> Discover
+            </a>
+
+            <a href="matches.html" class="side-link">
+                <span>🤝</span> My Matches
+            </a>
+
+            <a href="requests.html" class="side-link">
+                <span>✉</span> Requests
+            </a>
+
+            <a href="projects.html" class="side-link">
+                <span>▣</span> Projects
+            </a>
+
+            <a href="profile.html" class="side-link active">
+                <span>♙</span> My Profile
+            </a>
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="side-link">
+                <span>⚙</span> Settings
+            </a>
+
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">🚀</div>
+            <h3>Grow Together!</h3>
+            <p>Your skills can become someone's biggest opportunity.</p>
+            <a href="discover.html">Discover People →</a>
+        </div>
+
+        <div class="sidebar-footer">Career Swap © 2026</div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="dashboard-main profile-main">
+
+        <header class="dashboard-topbar">
+            <div>
+                <p class="topbar-date">YOUR PROFESSIONAL IDENTITY</p>
+                <h2>My Profile</h2>
+            </div>
+
+            <button class="profile-save-btn" id="saveProfileTop">
+                Save Changes
+            </button>
+        </header>
+
+        <!-- PROFILE HERO -->
+        <section class="profile-hero">
+
+            <div class="profile-avatar" id="profileAvatar">👨🏻‍💻</div>
+
+            <div class="profile-identity">
+                <span class="welcome-tag">✨ CAREER SWAP MEMBER</span>
+                <h1 id="displayName">Mohamad Samir Alam</h1>
+                <p id="displayRole">Computer Science Engineering Student</p>
+                <span class="profile-location">📍 Salem, India</span>
+            </div>
+
+            <div class="profile-completion">
+                <div class="completion-circle" id="completionCircle">
+                    <span id="completionNumber">75%</span>
+                </div>
+                <p>Profile Completion</p>
+            </div>
+
+        </section>
+
+        <!-- PROFILE FORM -->
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+                <div>
+                    <span class="section-label">ABOUT YOU</span>
+                    <h2>Personal Information</h2>
+                </div>
+                <span class="edit-indicator">✎ Editable</span>
+            </div>
+
+            <form id="profileForm">
+
+                <div class="profile-form-grid">
+
+                    <div class="profile-field">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName"
+                               value="Mohamad Samir Alam"
+                               placeholder="Enter your name">
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email">
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="role">Professional Role</label>
+                        <input type="text" id="role"
+                               value="Computer Science Engineering Student"
+                               placeholder="Your professional role">
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="education">Education</label>
+                        <input type="text" id="education"
+                               value="B.E. Computer Science Engineering"
+                               placeholder="Your education">
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="experience">Experience Level</label>
+                        <select id="experience">
+                            <option value="">Select experience</option>
+                            <option value="beginner" selected>Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div class="profile-field">
+                        <label for="location">Location</label>
+                        <input type="text" id="location"
+                               value="Salem, India"
+                               placeholder="Your location">
+                    </div>
+
+                </div>
+
+                <div class="profile-field full-field">
+                    <label for="bio">About Me</label>
+                    <textarea id="bio" rows="4"
+                        placeholder="Tell others about yourself, your interests and your goals..."></textarea>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- SKILLS OFFERED -->
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+                <div>
+                    <span class="section-label">SHARE YOUR KNOWLEDGE</span>
+                    <h2>Skills I Can Offer</h2>
+                    <p>These are the skills other people can discover.</p>
+                </div>
+            </div>
+
+            <div class="skill-input-row">
+                <input type="text" id="offerSkillInput"
+                       placeholder="Enter a skill (e.g. Java)">
+
+                <button type="button" id="addOfferSkill">
+                    + Add Skill
+                </button>
+            </div>
+
+            <!-- Skills will be loaded dynamically from MySQL -->
+            <div class="profile-skills" id="offerSkills">
+            </div>
+
+        </section>
+
+        <!-- LEARNING SKILLS -->
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+                <div>
+                    <span class="section-label">YOUR NEXT GOALS</span>
+                    <h2>Skills I Want to Learn</h2>
+                    <p>Find people who can help you learn these skills.</p>
+                </div>
+            </div>
+
+            <div class="skill-input-row">
+                <input type="text" id="learnSkillInput"
+                       placeholder="Enter a skill (e.g. React)">
+
+                <button type="button" id="addLearnSkill">
+                    + Add Skill
+                </button>
+            </div>
+
+            <!-- Learning skills will be loaded dynamically from MySQL -->
+            <div class="profile-skills learning-skills" id="learnSkills">
+            </div>
+
+        </section>
+
+        <!-- EDUCATION, EXPERIENCE & PROJECTS -->
+        <section class="profile-section">
+
+            <div class="profile-section-heading">
+                <div>
+                    <span class="section-label">YOUR JOURNEY</span>
+                    <h2>Projects & Experience</h2>
+                </div>
+            </div>
+
+            <div id="profileJourney">
+                <p>Loading your journey...</p>
+            </div>
+
+        </section>
+
+        <!-- FINAL SAVE -->
+        <div class="profile-final-save">
+            <p>Your profile helps us find better teammates for you.</p>
+
+            <button class="profile-save-btn" id="saveProfileBottom">
+                Save My Profile →
+            </button>
+        </div>
+
+        <footer class="dashboard-footer">
+            © 2026 Career Swap. Connecting skills. Building teams. 💜
+        </footer>
+
+    </main>
+
+    <script src="../js/profile.js"></script>
+
+</body>
+</html>

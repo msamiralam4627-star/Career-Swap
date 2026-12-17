@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Career Swap</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+
+    <main class="auth-container">
+        <section class="auth-card">
+            <a href="../index.html" class="brand">Career<span>Swap</span></a>
+
+            <h1>Welcome Back!</h1>
+            <p class="subtitle">Sign in to continue your learning journey.</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email address</label>
+                    <input type="email" id="loginEmail"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword"
+                           placeholder="Enter your password" required>
+                </div>
+
+                <p id="loginMessage" class="message" role="alert"></p>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+            </form>
+
+            <p class="switch-link">
+                Don't have an account?
+                <a href="register.html">Create account</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

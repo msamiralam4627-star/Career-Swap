@@ -1,0 +1,387 @@
+
+/* ================================
+   MATCHES PAGE HEADER
+================================ */
+
+.matches-header {
+    margin-bottom: 30px;
+}
+
+.matches-header h1 {
+    font-size: 30px;
+    margin: 8px 0;
+    color: var(--text-primary);
+}
+
+.matches-header p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.section-eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #a78bfa !important;
+}
+
+/* ================================
+   MATCH STATISTICS
+================================ */
+
+.match-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.match-stat-card {
+    padding: 22px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.match-stat-card span {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.match-stat-card h2 {
+    margin-top: 10px;
+    font-size: 28px;
+    color: var(--text-primary);
+}
+
+/* ================================
+   INFORMATION BANNER
+================================ */
+
+.match-info-banner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    background: rgba(139, 92, 246, 0.09);
+    border-radius: 15px;
+}
+
+.match-info-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    border-radius: 12px;
+    background: rgba(139, 92, 246, 0.18);
+}
+
+.match-info-banner h3 {
+    color: var(--text-primary);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.match-info-banner p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ================================
+   SEARCH AND FILTERS
+================================ */
+
+.match-controls {
+    display: grid;
+    grid-template-columns: 1fr 210px 180px;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.match-controls input,
+.match-controls select {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    outline: none;
+    font-size: 14px;
+}
+
+.match-controls input:focus,
+.match-controls select:focus {
+    border-color: #a78bfa;
+}
+
+/* ================================
+   SECTION HEADING
+================================ */
+
+.matches-section-heading {
+    margin-bottom: 20px;
+}
+
+.matches-section-heading h2 {
+    color: var(--text-primary);
+    font-size: 22px;
+}
+
+.matches-section-heading p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* ================================
+   MATCH CARDS
+================================ */
+
+.matches-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.match-card {
+    min-width: 0;
+    padding: 23px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b5cf6;
+    box-shadow: var(--shadow);
+}
+
+.match-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.match-person {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.match-avatar {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7c3aed, #a78bfa);
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.match-person h3 {
+    color: var(--text-primary);
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.match-person p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.compatibility {
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.compatibility strong {
+    display: block;
+    color: #a78bfa;
+    font-size: 21px;
+}
+
+.compatibility span {
+    font-size: 10px;
+    color: var(--text-secondary);
+}
+
+/* Skill groups */
+
+.match-skill-group {
+    margin-bottom: 17px;
+}
+
+.match-skill-group h4 {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.match-skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.match-skill-tag {
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.offer-tag {
+    color: #4ade80;
+    background: rgba(34, 197, 94, 0.11);
+}
+
+.learn-tag {
+    color: #c4b5fd;
+    background: rgba(139, 92, 246, 0.13);
+}
+
+/* Match explanation */
+
+.match-reason {
+    padding: 12px;
+    border-radius: 9px;
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Card footer */
+
+.match-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.match-location {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.connect-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    background: #7c3aed;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.connect-btn:hover {
+    background: #6d28d9;
+}
+
+.connect-btn.pending {
+    background: #92400e;
+    cursor: default;
+}
+
+.connect-btn.connected {
+    background: #166534;
+    cursor: default;
+}
+
+.connect-btn:disabled {
+    opacity: 0.85;
+}
+
+/* Empty state */
+
+.empty-matches {
+    padding: 45px 15px;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.empty-matches h3 {
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 950px) {
+    .matches-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .match-controls {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .match-controls input {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .match-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .match-stat-card {
+        padding: 17px;
+    }
+
+    .match-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .match-controls input {
+        grid-column: auto;
+    }
+
+    .match-info-banner {
+        align-items: flex-start;
+        padding: 17px;
+    }
+
+    .match-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .match-card-top {
+        align-items: flex-start;
+    }
+
+    .match-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .connect-btn {
+        width: 100%;
+    }
+}

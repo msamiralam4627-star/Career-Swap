@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <a href="../index.html" class="logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <button
+            id="sidebarToggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+    </header>
+
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+            <div class="user-avatar">👨🏻‍💻</div>
+
+            <div>
+                <h4>Welcome, User</h4>
+                <p>Loading profile...</p>
+            </div>
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="side-link active">
+                <span>◈</span> Dashboard
+            </a>
+
+            <a href="discover.html" class="side-link">
+                <span>🔍</span> Discover
+            </a>
+
+            <a href="matches.html" class="side-link">
+                <span>🤝</span> My Matches
+            </a>
+
+            <a href="requests.html" class="side-link">
+                <span>✉</span> Requests
+            </a>
+
+            <a href="projects.html" class="side-link">
+                <span>▣</span> Projects
+            </a>
+
+            <a href="profile.html" class="side-link">
+                <span>♙</span> My Profile
+            </a>
+
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="settings.html" class="side-link">
+                <span>⚙</span> Settings
+            </a>
+
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">🚀</div>
+
+            <h3>Grow Together!</h3>
+
+            <p>
+                Your skills can become
+                someone's biggest opportunity.
+            </p>
+
+            <a href="profile.html">Update Profile →</a>
+
+        </div>
+
+        <div class="sidebar-footer">
+            Career Swap © 2026
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP HEADER -->
+        <header class="dashboard-topbar">
+
+            <div>
+                <p class="topbar-date">YOUR COLLABORATION SPACE</p>
+                <h2>Discover Opportunities</h2>
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="dashboard-search">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="globalSearch"
+                        placeholder="Search people or skills...">
+                </div>
+
+                <button class="notification-btn" aria-label="Notifications">
+                    ♧
+                    <span></span>
+                </button>
+
+                <a href="profile.html" class="topbar-avatar">
+                    👨🏻‍💻
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME BANNER -->
+        <section class="dashboard-welcome">
+
+            <div>
+
+                <span class="welcome-tag">
+                    ✨ YOUR NEXT OPPORTUNITY STARTS HERE
+                </span>
+
+                <h1>
+                    Let's build something
+                    <span class="gradient-text">amazing.</span>
+                </h1>
+
+                <p>
+                    Discover talented teammates,
+                    share your knowledge and
+                    turn your ideas into reality.
+                </p>
+
+                <a href="projects.html" class="btn btn-primary">
+                    Explore Projects →
+                </a>
+
+            </div>
+
+            <div class="welcome-illustration">
+                🤝
+                <span>Connect. Collaborate. Create.</span>
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="dashboard-stats">
+
+            <article class="dash-stat-card">
+                <div class="dash-stat-icon purple">💡</div>
+                <p>My Skills</p>
+                <h2>05</h2>
+                <span>Skills you can share</span>
+            </article>
+
+            <article class="dash-stat-card">
+                <div class="dash-stat-icon blue">🎯</div>
+                <p>Potential Matches</p>
+                <h2>12</h2>
+                <span>People to collaborate with</span>
+            </article>
+
+            <article class="dash-stat-card">
+                <div class="dash-stat-icon pink">🤝</div>
+                <p>Connections</p>
+                <h2>08</h2>
+                <span>Your network</span>
+            </article>
+
+            <article class="dash-stat-card">
+                <div class="dash-stat-icon orange">🚀</div>
+                <p>Active Projects</p>
+                <h2>03</h2>
+                <span>Projects in progress</span>
+            </article>
+
+        </section>
+
+
+        <!-- SKILL DISCOVERY -->
+        <section class="discover-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <span class="section-label">EXPLORE COMMUNITY</span>
+                    <h2>Discover Talents</h2>
+                    <p>Find people with skills that complement yours.</p>
+                </div>
+
+                <a href="matches.html" class="dashboard-view-link">
+                    View All Matches →
+                </a>
+
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="discover-filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Skills
+                </button>
+
+                <button class="filter-btn" data-filter="programming">
+                    Programming
+                </button>
+
+                <button class="filter-btn" data-filter="ai">
+                    AI / ML
+                </button>
+
+                <button class="filter-btn" data-filter="design">
+                    Design
+                </button>
+
+                <button class="filter-btn" data-filter="other">
+                    Other Roles
+                </button>
+
+            </div>
+
+
+            <!-- DYNAMIC PEOPLE CARDS FROM MYSQL -->
+            <div class="talent-grid" id="talentGrid">
+
+                <p id="loadingTalents">
+                    Loading registered users...
+                </p>
+
+            </div>
+
+            <!-- EMPTY RESULTS -->
+            <p id="emptyResults" class="empty-results" style="display:none;">
+                No matching teammates found.
+            </p>
+
+        </section>
+
+
+        <!-- BOTTOM PANELS -->
+        <section class="dashboard-bottom">
+
+            <div class="dashboard-panel">
+
+                <div class="dashboard-section-heading">
+
+                    <div>
+                        <span class="section-label">YOUR JOURNEY</span>
+                        <h2>Skills I Can Offer</h2>
+                    </div>
+
+                    <a href="profile.html" class="dashboard-view-link">
+                        Edit →
+                    </a>
+
+                </div>
+
+                <div class="my-skill-list">
+                    <span>Loading skills..</span>
+                </div>
+
+            </div>
+
+
+            <div class="dashboard-panel">
+
+                <div class="dashboard-section-heading">
+
+                    <div>
+                        <span class="section-label">LEARNING GOALS</span>
+                        <h2>Skills I Want to Learn</h2>
+                    </div>
+
+                </div>
+
+                <div class="my-skill-list learning-skill-list">
+                    <span>Loading skills...</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© 2026 Career Swap. Built for collaboration. 💜</p>
+        </footer>
+
+    </main>
+
+
+    <!-- CONNECTION REQUEST MODAL -->
+    <div class="modal-overlay" id="connectionModal">
+
+        <div class="connection-modal">
+
+            <button
+                class="modal-close"
+                id="closeConnectionModal"
+                type="button">
+                &times;
+            </button>
+
+            <div class="modal-icon">🤝</div>
+
+            <h2>Send Connection Request</h2>
+
+            <p id="connectionUserName">
+                Connect with this talented individual.
+            </p>
+
+            <div class="modal-actions">
+
+                <button
+                    id="cancelConnection"
+                    class="cancel-btn"
+                    type="button">
+                    Cancel
+                </button>
+
+                <button
+                    id="confirmConnection"
+                    class="confirm-btn"
+                    type="button">
+                    Send Request
+                </button>
+
+            </div>
+
+            <p id="connectionMessage" class="modal-message"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- DASHBOARD JAVASCRIPT -->
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

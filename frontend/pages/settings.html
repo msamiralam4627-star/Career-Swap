@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/settings.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <a href="../index.html" class="logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <button id="sidebarToggle" class="menu-toggle"
+                type="button" aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+            <div class="user-avatar">👨🏻‍💻</div>
+            <div>
+                <h4>Welcome, User</h4>
+                <p>Loading profile...</p>
+            </div>
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="side-link"><span>◈</span> Dashboard</a>
+            <a href="discover.html" class="side-link"><span>🔍</span> Discover</a>
+            <a href="matches.html" class="side-link"><span>🤝</span> My Matches</a>
+            <a href="requests.html" class="side-link"><span>✉</span> Requests</a>
+            <a href="projects.html" class="side-link"><span>▣</span> Projects</a>
+            <a href="profile.html" class="side-link"><span>♙</span> My Profile</a>
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+            <a href="settings.html" class="side-link active">
+                <span>⚙</span> Settings
+            </a>
+
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">🚀</div>
+            <h3>Grow Together!</h3>
+            <p>Your skills can become someone's biggest opportunity.</p>
+            <a href="profile.html">Update Profile →</a>
+        </div>
+
+        <div class="sidebar-footer">
+            Career Swap © 2026
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-topbar">
+            <div>
+                <p class="topbar-date">ACCOUNT PREFERENCES</p>
+                <h2>Settings</h2>
+            </div>
+        </header>
+
+        <section class="settings-intro">
+            <span class="section-label">MANAGE YOUR ACCOUNT</span>
+            <h1>Account Settings</h1>
+            <p>Manage your account information and keep your account secure.</p>
+        </section>
+
+        <!-- ACCOUNT INFORMATION -->
+        <section class="settings-card">
+
+            <div class="settings-card-heading">
+                <div class="settings-icon">👤</div>
+                <div>
+                    <h2>Account Information</h2>
+                    <p>Your registered Career Swap account details.</p>
+                </div>
+            </div>
+
+            <div class="settings-fields">
+                <div class="settings-field">
+                    <label>Full Name</label>
+                    <input type="text" id="settingsName" readonly>
+                </div>
+
+                <div class="settings-field">
+                    <label>Email Address</label>
+                    <input type="email" id="settingsEmail" readonly>
+                </div>
+
+                <div class="settings-field">
+                    <label>Role</label>
+                    <input type="text" id="settingsRole" readonly>
+                </div>
+
+                <div class="settings-field">
+                    <label>Location</label>
+                    <input type="text" id="settingsLocation" readonly>
+                </div>
+            </div>
+
+            <a href="profile.html" class="settings-link">
+                Edit profile →
+            </a>
+        </section>
+
+        <!-- CHANGE PASSWORD -->
+        <section class="settings-card">
+
+            <div class="settings-card-heading">
+                <div class="settings-icon">🔐</div>
+                <div>
+                    <h2>Change Password</h2>
+                    <p>Update your password to protect your account.</p>
+                </div>
+            </div>
+
+            <form id="passwordForm">
+
+                <div class="settings-field">
+                    <label for="currentPassword">Current Password</label>
+                    <input type="password" id="currentPassword"
+                           placeholder="Enter your current password"
+                           autocomplete="current-password" required>
+                </div>
+
+                <div class="settings-field">
+                    <label for="newPassword">New Password</label>
+                    <input type="password" id="newPassword"
+                           placeholder="Enter your new password"
+                           minlength="8" autocomplete="new-password" required>
+                </div>
+
+                <div class="settings-field">
+                    <label for="confirmPassword">Confirm New Password</label>
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm your new password"
+                           minlength="8" autocomplete="new-password" required>
+                </div>
+
+                <p class="password-hint">
+                    Your new password must contain at least 8 characters.
+                </p>
+
+                <button type="submit" class="settings-primary-btn"
+                        id="changePasswordButton">
+                    Update Password
+                </button>
+
+                <p id="passwordMessage" class="settings-message"
+                   role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- SECURITY AND PRIVACY -->
+        <section class="settings-card">
+
+            <div class="settings-card-heading">
+                <div class="settings-icon">🛡️</div>
+                <div>
+                    <h2>Security & Privacy</h2>
+                    <p>Learn how Career Swap protects your account.</p>
+                </div>
+            </div>
+
+            <div class="security-item">
+                <div>
+                    <h3>Password Protection</h3>
+                    <p>Your password is stored using BCrypt hashing.</p>
+                </div>
+                <span class="security-status">Enabled ✓</span>
+            </div>
+
+            <div class="security-item">
+                <div>
+                    <h3>JWT Authentication</h3>
+                    <p>Protected account features require authentication.</p>
+                </div>
+                <span class="security-status">Enabled ✓</span>
+            </div>
+
+            <div class="security-item">
+                <div>
+                    <h3>Account Privacy</h3>
+                    <p>Your password is never included in your profile response.</p>
+                </div>
+                <span class="security-status">Protected ✓</span>
+            </div>
+
+        </section>
+
+        <!-- LOGOUT -->
+        <section class="settings-card logout-settings">
+            <div>
+                <h2>Sign Out</h2>
+                <p>Log out of your Career Swap account on this browser.</p>
+            </div>
+
+            <button class="settings-logout-btn" id="settingsLogout"
+                    type="button">
+                Logout →
+            </button>
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 Career Swap. Built for collaboration. 💜</p>
+        </footer>
+
+    </main>
+
+    <script src="../js/settings.js"></script>
+
+</body>
+</html>

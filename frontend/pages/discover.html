@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Teammates | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/discover.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- MOBILE HEADER -->
+
+    <header class="mobile-header">
+
+        <a href="../index.html" class="logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <button
+            id="sidebarToggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle sidebar"
+            aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+
+            <div class="user-avatar">👨🏻‍💻</div>
+
+            <div>
+                <h4>Welcome, User</h4>
+                <p>Career Swap Member</p>
+            </div>
+
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="side-link">
+                <span>◈</span> Dashboard
+            </a>
+
+            <a href="discover.html" class="side-link active">
+                <span>🔍</span> Discover
+            </a>
+
+            <a href="matches.html" class="side-link">
+                <span>🤝</span> My Matches
+            </a>
+
+            <a href="requests.html" class="side-link">
+                <span>✉</span> Requests
+            </a>
+
+            <a href="projects.html" class="side-link">
+                <span>▣</span> Projects
+            </a>
+
+            <a href="profile.html" class="side-link">
+                <span>♙</span> My Profile
+            </a>
+
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+
+            <a href="#" class="side-link">
+                <span>⚙</span> Settings
+            </a>
+
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+
+        </nav>
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">🚀</div>
+
+            <h3>Grow Together!</h3>
+
+            <p>
+                Your skills can become someone's biggest opportunity.
+            </p>
+
+            <a href="profile.html">Update Profile →</a>
+
+        </div>
+
+        <div class="sidebar-footer">
+            Career Swap © 2026
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="dashboard-main discover-main">
+
+        <!-- HEADER -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <p class="topbar-date">
+                    EXPLORE OUR COMMUNITY
+                </p>
+
+                <h2>Discover Teammates</h2>
+
+            </div>
+
+            <div class="topbar-actions">
+
+                <a href="profile.html" class="topbar-avatar">
+                    👨🏻‍💻
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- HERO BANNER -->
+
+        <section class="discover-hero">
+
+            <div>
+
+                <span class="welcome-tag">
+                    ✨ FIND YOUR PERFECT COLLABORATOR
+                </span>
+
+                <h1>
+                    Great skills deserve
+                    <span class="gradient-text">
+                        great teammates.
+                    </span>
+                </h1>
+
+                <p>
+                    Explore talented developers, designers and innovators.
+                    Find people whose skills complement yours.
+                </p>
+
+            </div>
+
+            <div class="discover-hero-icon">
+                🤝
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+
+        <section class="people-search-section">
+
+            <div class="people-search-box">
+
+                <span aria-hidden="true">⌕</span>
+
+                <input
+                    type="search"
+                    id="peopleSearch"
+                    placeholder="Search by name, Java, Python, Machine Learning..."
+                    autocomplete="off"
+                    aria-label="Search teammates by name, role, location or skill">
+
+                <button
+                    id="clearSearch"
+                    type="button"
+                    aria-label="Clear search">
+                    ✕
+                </button>
+
+            </div>
+
+            <div class="search-info">
+
+                <span>💡</span>
+
+                Try searching for names, roles, locations or skills
+                like Java, Python or React.
+
+            </div>
+
+        </section>
+
+
+        <!-- FILTERS -->
+
+        <section class="people-filter-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        REFINE YOUR SEARCH
+                    </span>
+
+                    <h2>Find Your People</h2>
+
+                </div>
+
+                <button
+                    class="reset-filters"
+                    id="resetFilters"
+                    type="button">
+
+                    ↻ Reset Filters
+
+                </button>
+
+            </div>
+
+
+            <div class="filter-groups">
+
+                <div class="filter-group">
+
+                    <label for="categoryFilter">
+                        Skill Category
+                    </label>
+
+                    <select id="categoryFilter">
+
+                        <option value="all">
+                            All Categories
+                        </option>
+
+                        <option value="programming">
+                            Programming
+                        </option>
+
+                        <option value="ai">
+                            AI / Machine Learning
+                        </option>
+
+                        <option value="design">
+                            UI / UX Design
+                        </option>
+
+                        <option value="data">
+                            Data Science
+                        </option>
+
+                        <option value="cloud">
+                            Cloud Computing
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PEOPLE RESULTS -->
+
+        <section class="people-results-section">
+
+            <div class="results-heading">
+
+                <div>
+
+                    <h2>People You May Like</h2>
+
+                    <p>
+                        Discover potential collaborators for your next project.
+                    </p>
+
+                </div>
+
+                <span class="results-count" id="resultsCount">
+                    Loading teammates...
+                </span>
+
+            </div>
+
+
+            <!-- DYNAMIC USER CARDS -->
+
+            <div class="people-grid" id="peopleGrid">
+
+                <p id="loadingPeople">
+                    Loading registered teammates...
+                </p>
+
+            </div>
+
+
+            <!-- EMPTY STATE -->
+
+            <div class="no-people" id="noPeople" style="display:none;">
+
+                <span>🔎</span>
+
+                <h3>No teammates found</h3>
+
+                <p>
+                    Try changing your search or filters.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            © 2026 Career Swap.
+            Connecting skills. Building teams. 💜
+
+        </footer>
+
+    </main>
+
+
+    <!-- DISCOVER JAVASCRIPT -->
+
+    <script src="../js/discover.js?v=2"></script>
+
+</body>
+</html>

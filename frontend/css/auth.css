@@ -1,0 +1,176 @@
+
+/* CAREER SWAP AUTHENTICATION THEME */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(118, 82, 232, 0.18), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.15), transparent 35%),
+        #0b0b1e;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 42px;
+    background: rgba(25, 25, 50, 0.95);
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    color: #f8f7ff;
+    backdrop-filter: blur(15px);
+}
+
+.brand {
+    display: block;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+    margin-bottom: 28px;
+    letter-spacing: -1px;
+}
+
+.brand span {
+    background: linear-gradient(90deg, #a855f7, #7652e8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa8c3;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #e7e4f5;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 15px;
+    background: #12122a;
+    border: 1px solid #343452;
+    border-radius: 10px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.form-group input::placeholder {
+    color: #77758f;
+}
+
+.form-group input:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.13);
+}
+
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(100deg, #7652e8, #a855f7);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(118, 82, 232, 0.35);
+}
+
+.auth-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.switch-link {
+    margin-top: 25px;
+    text-align: center;
+    color: #aaa8c3;
+    font-size: 14px;
+}
+
+.switch-link a {
+    color: #a855f7;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.switch-link a:hover {
+    color: #c084fc;
+    text-decoration: underline;
+}
+
+.message {
+    min-height: 18px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.message.error {
+    color: #fb7185;
+}
+
+.message.success {
+    color: #4ade80;
+}
+
+@media (max-width: 500px) {
+    .auth-card {
+        padding: 30px 23px;
+    }
+
+    .auth-card h1 {
+        font-size: 25px;
+    }
+
+    .brand {
+        font-size: 28px;
+    }
+}

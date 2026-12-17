@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requests | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/requests.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+            <div class="user-avatar">👨🏻‍💻</div>
+            <div>
+                <h4>Welcome, Samir</h4>
+                <p>Student Developer</p>
+            </div>
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="side-link">
+                <span>◈</span> Dashboard
+            </a>
+            <a href="discover.html" class="side-link">
+                <span>🔍</span> Discover
+            </a>
+            <a href="matches.html" class="side-link">
+                <span>🤝</span> My Matches
+            </a>
+            <a href="requests.html" class="side-link active">
+                <span>✉</span> Requests
+            </a>
+            <a href="projects.html" class="side-link">
+                <span>▣</span> Projects
+            </a>
+            <a href="profile.html" class="side-link">
+                <span>♙</span> My Profile
+            </a>
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="side-link">
+                <span>⚙</span> Settings
+            </a>
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">🚀</div>
+            <h3>Grow Together!</h3>
+            <p>Your skills can become someone's biggest opportunity.</p>
+            <a href="profile.html">Update Profile →</a>
+        </div>
+
+        <div class="sidebar-footer">Career Swap © 2026</div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="mobile-header">
+            <a href="../index.html" class="logo">
+                Career<span class="gradient-text">Swap.</span>
+            </a>
+            <button id="sidebarToggle" class="menu-toggle"
+                    type="button" aria-label="Toggle navigation"
+                    aria-expanded="false">☰</button>
+        </header>
+
+        <!-- Page Heading -->
+        <section class="requests-header">
+            <div>
+                <p class="section-eyebrow">BUILD YOUR NETWORK</p>
+                <h1>Connection Requests ✉️</h1>
+                <p>Manage your collaboration requests and grow your network.</p>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="request-stats">
+            <div class="request-stat-card">
+                <span>Incoming Requests</span>
+                <h2 id="incomingCount">0</h2>
+            </div>
+
+            <div class="request-stat-card">
+                <span>Sent Requests</span>
+                <h2 id="sentCount">0</h2>
+            </div>
+
+            <div class="request-stat-card">
+                <span>Accepted Requests</span>
+                <h2 id="acceptedCount">0</h2>
+            </div>
+        </section>
+
+        <!-- Tabs -->
+        <section class="request-tabs">
+            <button class="request-tab active" data-tab="incoming">
+                Incoming
+            </button>
+
+            <button class="request-tab" data-tab="sent">
+                Sent
+            </button>
+
+            <button class="request-tab" data-tab="accepted">
+                Accepted
+            </button>
+        </section>
+
+        <!-- Request List -->
+        <section class="requests-section">
+
+            <div class="requests-section-heading">
+                <h2 id="requestSectionTitle">Incoming Requests</h2>
+                <p id="requestSectionDescription">
+                    People who want to connect and collaborate with you.
+                </p>
+            </div>
+
+            <div class="requests-grid" id="requestsGrid"></div>
+
+            <div class="empty-requests" id="emptyRequests" hidden>
+                <div class="empty-icon">📭</div>
+                <h3>No requests here yet</h3>
+                <p>When someone sends you a connection request, it will appear here.</p>
+            </div>
+
+        </section>
+
+
+<!-- CAREER SWAP CUSTOM POPUP -->
+<div class="cs-modal-overlay" id="csModalOverlay" aria-hidden="true">
+    <div class="cs-modal" role="dialog" aria-modal="true"
+         aria-labelledby="csModalTitle">
+
+        <div class="cs-modal-header">
+            <div class="cs-modal-brand">
+                <div class="cs-modal-logo">✦</div>
+                <span>CareerSwap</span>
+            </div>
+
+            <button type="button" class="cs-modal-close"
+                    id="csModalClose">&times;</button>
+        </div>
+
+        <div class="cs-modal-content">
+            <div class="cs-modal-icon" id="csModalIcon">✓</div>
+
+            <h2 id="csModalTitle">Request Accepted!</h2>
+
+            <p id="csModalMessage">
+                You are now connected with this member.
+            </p>
+        </div>
+
+        <div class="cs-modal-actions">
+            <button type="button" class="cs-modal-confirm"
+                    id="csModalConfirm">
+                Got it
+            </button>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/requests.js"></script>
+
+</body>
+</html>

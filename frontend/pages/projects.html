@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/projects.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    
+<aside class="sidebar" id="sidebar">
+
+    <a href="../index.html" class="logo sidebar-logo">
+        Career<span class="gradient-text">Swap.</span>
+    </a>
+
+    <div class="sidebar-user">
+        <div class="user-avatar">👨🏻‍💻</div>
+        <div>
+            <h4>Welcome, Samir</h4>
+            <p>Student Developer</p>
+        </div>
+    </div>
+
+    <span class="sidebar-label">MAIN MENU</span>
+
+    <nav class="sidebar-nav">
+        <a href="dashboard.html" class="side-link">
+            <span>◈</span> Dashboard
+        </a>
+
+        <a href="discover.html" class="side-link">
+            <span>🔍</span> Discover
+        </a>
+
+        <a href="matches.html" class="side-link">
+            <span>🤝</span> My Matches
+        </a>
+
+        <a href="projects.html" class="side-link active">
+            <span>▣</span> Projects
+        </a>
+
+        <a href="requests.html" class="side-link">
+            <span>✉</span> Requests
+        </a>
+
+        <a href="projects.html" class="side-link">
+            <span>▣</span> Projects
+        </a>
+
+        <a href="profile.html" class="side-link">
+            <span>♙</span> My Profile
+        </a>
+    </nav>
+
+    <span class="sidebar-label">PREFERENCES</span>
+
+    <nav class="sidebar-nav">
+        <a href="#" class="side-link">
+            <span>⚙</span> Settings
+        </a>
+
+        <a href="../index.html" class="side-link logout-link">
+            <span>↪</span> Logout
+        </a>
+    </nav>
+
+    <div class="sidebar-promo">
+        <div class="promo-icon">🚀</div>
+        <h3>Grow Together!</h3>
+        <p>Your skills can become someone's biggest opportunity.</p>
+        <a href="profile.html">Update Profile →</a>
+    </div>
+
+    <div class="sidebar-footer">
+        Career Swap © 2026
+    </div>
+
+</aside>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="mobile-header">
+            <a href="../index.html" class="logo">
+                Career<span class="gradient-text">Swap.</span>
+            </a>
+
+            <button id="sidebarToggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+        </header>
+
+        <section class="projects-header">
+            <div>
+                <p class="section-eyebrow">COLLABORATE & BUILD</p>
+                <h1>Explore Projects 🚀</h1>
+                <p>Find exciting projects, share your skills, and build something amazing together.</p>
+            </div>
+
+            <button class="create-project-btn" id="openProjectForm">
+                + Create Project
+            </button>
+        </section>
+
+        <!-- Statistics -->
+        <section class="project-stats">
+            <div class="project-stat-card">
+                <span>Total Projects</span>
+                <h2 id="totalProjects">0</h2>
+            </div>
+            <div class="project-stat-card">
+                <span>Open Projects</span>
+                <h2 id="openProjects">0</h2>
+            </div>
+            <div class="project-stat-card">
+                <span>My Applications</span>
+                <h2 id="myApplications">0</h2>
+            </div>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="project-controls">
+            <input type="search" id="projectSearch"
+                   placeholder="Search projects by name or skill...">
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Web Development">Web Development</option>
+                <option value="AI / ML">AI / ML</option>
+                <option value="Mobile App">Mobile App</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <select id="statusFilter">
+                <option value="all">All Status</option>
+                <option value="Open">Open</option>
+                <option value="In Progress">In Progress</option>
+            </select>
+        </section>
+
+        <!-- Project List -->
+        <section class="projects-section">
+            <div class="projects-section-heading">
+                <div>
+                    <h2>Available Projects</h2>
+                    <p>Discover opportunities and join a team.</p>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+
+            <div class="empty-projects" id="emptyProjects" hidden>
+                <h3>No projects found</h3>
+                <p>Try changing your search or filters.</p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<!-- Create Project Modal -->
+<div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-content">
+
+        <button class="modal-close" id="closeProjectForm"
+                aria-label="Close form">&times;</button>
+
+        <h2>Create a New Project</h2>
+        <p>Tell the community what you're planning to build.</p>
+
+        <form id="createProjectForm">
+
+            <label for="projectTitle">Project Title</label>
+            <input type="text" id="projectTitle"
+                   placeholder="e.g. AI-powered Learning Platform"
+                   maxlength="80" required>
+
+            <label for="projectDescription">Project Description</label>
+            <textarea id="projectDescription"
+                      placeholder="Describe your project..."
+                      maxlength="600" required></textarea>
+
+            <label for="projectCategory">Category</label>
+            <select id="projectCategory" required>
+                <option value="">Select category</option>
+                <option value="Web Development">Web Development</option>
+                <option value="AI / ML">AI / ML</option>
+                <option value="Mobile App">Mobile App</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="projectSkills">Required Skills</label>
+            <input type="text" id="projectSkills"
+                   placeholder="Java, React, MySQL" required>
+
+            <label for="teamSize">Team Size</label>
+            <input type="number" id="teamSize"
+                   min="2" max="20" value="4" required>
+
+            <button type="submit" class="submit-project-btn">
+                Create Project
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/projects.js"></script>
+
+</body>
+</html>

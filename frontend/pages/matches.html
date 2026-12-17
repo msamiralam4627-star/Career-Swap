@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Matches | Career Swap</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/matches.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    
+    <aside class="sidebar" id="sidebar">
+
+        <a href="../index.html" class="logo sidebar-logo">
+            Career<span class="gradient-text">Swap.</span>
+        </a>
+
+        <div class="sidebar-user">
+            <div class="user-avatar">👨🏻‍💻</div>
+            <div>
+                <h4>Welcome, Samir</h4>
+                <p>Student Developer</p>
+            </div>
+        </div>
+
+        <span class="sidebar-label">MAIN MENU</span>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="side-link">
+                <span>◈</span> Dashboard
+            </a>
+
+            <a href="discover.html" class="side-link">
+                <span>🔍</span> Discover
+            </a>
+
+            <a href="matches.html" class="side-link active">
+                <span>🤝</span> My Matches
+            </a>
+
+            <a href="requests.html" class="side-link">
+                <span>✉</span> Requests
+            </a>
+
+            <a href="projects.html" class="side-link">
+                <span>▣</span> Projects
+            </a>
+
+            <a href="profile.html" class="side-link">
+                <span>♙</span> My Profile
+            </a>
+        </nav>
+
+        <span class="sidebar-label">PREFERENCES</span>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="side-link">
+                <span>⚙</span> Settings
+            </a>
+
+            <a href="../index.html" class="side-link logout-link">
+                <span>↪</span> Logout
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">🚀</div>
+            <h3>Grow Together!</h3>
+            <p>Your skills can become someone's biggest opportunity.</p>
+            <a href="profile.html">Update Profile →</a>
+        </div>
+
+        <div class="sidebar-footer">
+            Career Swap © 2026
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <header class="mobile-header">
+            <a href="../index.html" class="logo">
+                Career<span class="gradient-text">Swap.</span>
+            </a>
+
+            <button id="sidebarToggle"
+                    class="menu-toggle"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+        </header>
+
+        <!-- Page Header -->
+        <section class="matches-header">
+            <div>
+                <p class="section-eyebrow">FIND YOUR PERFECT TEAMMATE</p>
+                <h1>My Matches 🤝</h1>
+                <p>Connect with people who complement your skills and share your goals.</p>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="match-stats">
+            <div class="match-stat-card">
+                <span>Accepted Connections</span>
+                <h2 id="totalMatches">0</h2>
+            </div>
+
+            <div class="match-stat-card">
+                <span>Pending Requests Sent</span>
+                <h2 id="requestsSent">0</h2>
+            </div>
+
+            <div class="match-stat-card">
+                <span>Total Connected</span>
+                <h2 id="connectedCount">0</h2>
+            </div>
+        </section>
+
+        <!-- Matching Information -->
+        <section class="match-info-banner">
+            <div class="match-info-icon">✨</div>
+            <div>
+                <h3>Better skills. Better collaboration.</h3>
+                <p>Explore people who can teach you something new while learning from your expertise.</p>
+            </div>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="match-controls">
+            <input
+                type="search"
+                id="matchSearch"
+                placeholder="Search connected people..."
+            >
+
+            <select id="matchSort">
+                <option value="name">Name A-Z</option>
+                <option value="za">Name Z-A</option>
+                <option value="newest">Recently Connected</option>
+                <option value="oldest">Oldest Connections</option>
+            </select>
+        </section>
+
+        <!-- Matches -->
+        <section class="matches-section">
+
+            <div class="matches-section-heading">
+                <div>
+                    <h2>Your Connections</h2>
+                    <p>People who have accepted your connection requests.</p>
+                </div>
+            </div>
+
+            <div class="matches-grid" id="matchesGrid"></div>
+
+            <div class="empty-matches" id="emptyMatches" hidden>
+                <h3>No connections yet 🤝</h3>
+                <p>
+                    When someone accepts your connection request,
+                    they will appear here. Discover people and start collaborating!
+                </p>
+                <a href="discover.html" class="btn btn-primary">
+                    Discover People →
+                    </a>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="../js/main.js"></script>
+<script src="../js/matches.js"></script>
+
+</body>
+</html>

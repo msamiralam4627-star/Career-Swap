@@ -1,0 +1,241 @@
+
+/* =====================================
+   CAREER SWAP SETTINGS PAGE
+===================================== */
+
+.settings-intro {
+    margin-bottom: 30px;
+}
+
+.settings-intro h1 {
+    font-size: 30px;
+    margin: 12px 0;
+    font-weight: 800;
+}
+
+.settings-intro p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.settings-card {
+    padding: 27px;
+    margin-bottom: 25px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.settings-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.settings-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 13px;
+    background: rgba(155, 120, 255, .15);
+    font-size: 23px;
+}
+
+.settings-card-heading h2,
+.logout-settings h2 {
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.settings-card-heading p,
+.logout-settings p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.settings-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.settings-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.settings-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.settings-field input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: rgba(255,255,255,.035);
+    color: var(--text-primary);
+    font-size: 13px;
+    outline: none;
+}
+
+.settings-field input:focus {
+    border-color: #9b78ff;
+}
+
+.settings-field input[readonly] {
+    opacity: .75;
+    cursor: default;
+}
+
+.settings-link {
+    display: inline-block;
+    margin-top: 5px;
+    color: #b69aff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.settings-link:hover {
+    color: #d2bfff;
+}
+
+.password-hint {
+    margin: 0 0 18px;
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.settings-primary-btn {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(100deg, #9333ea, #6b21a8);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.settings-primary-btn:hover {
+    opacity: .9;
+}
+
+.settings-primary-btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.settings-message {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.settings-message.success {
+    color: #4ade80;
+}
+
+.settings-message.error {
+    color: #fb7185;
+}
+
+.security-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.security-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.security-item h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.security-item p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.security-status {
+    color: #4ade80;
+    background: rgba(74, 222, 128, .10);
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.logout-settings {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.settings-logout-btn {
+    padding: 11px 20px;
+    border: 1px solid rgba(244, 63, 94, .35);
+    border-radius: 9px;
+    background: rgba(244, 63, 94, .10);
+    color: #fb7185;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.settings-logout-btn:hover {
+    background: rgba(244, 63, 94, .20);
+}
+
+@media (max-width: 768px) {
+    .settings-intro h1 {
+        font-size: 25px;
+    }
+
+    .settings-fields {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .security-item,
+    .logout-settings {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .settings-primary-btn,
+    .settings-logout-btn {
+        width: 100%;
+    }
+
+    .security-status {
+        white-space: normal;
+    }
+}
